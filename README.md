@@ -90,7 +90,7 @@ jupyter lab
 
 Then open `HQCNN_MedMNIST.ipynb`.
 
-> 💡 The notebook includes automatic setup cells for library installation and GPU detection. Perfect for Google Colab as well.
+>  The notebook includes automatic setup cells for library installation and GPU detection. Perfect for Google Colab as well.
 
 ---
 
@@ -118,7 +118,7 @@ You will see:
 
 ---
 
-## 📊 Results (Reported in Paper)
+##  Results (Reported in Paper)
 
 | Dataset                   | HQCNN Accuracy | HQCNN AUC | Best Classical Baseline |
 | ------------------------- | -------------- | --------- | ----------------------- |
